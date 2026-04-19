@@ -4,9 +4,9 @@ Bienvenido al espacio de documentación interna del proyecto. Aquí encontrarás
 
 ## Páginas
 
-- [1. Flujo de trabajo Git](Flujo-de-trabajo-Git)
-- [2. Asignación de Issues](Asignación-de-Issues)
-- [3. Versionado y Releases](Versionado-y-Releases)
+- [1. Flujo de trabajo Git](1.Flujo-de-trabajo-Git)
+- [2. Asignación de Issues](2.Asignación-de-Issues)
+- [3. Versionado y Releases](3.Versionado-y-Releases)
 
 ## Recursos útiles
 
