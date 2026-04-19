@@ -1,5 +1,3 @@
-# Versionado y Releases
-
 ## Tags
 
 | Tag | Entrega | Descripción |
