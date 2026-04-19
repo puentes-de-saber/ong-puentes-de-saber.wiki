@@ -1,1 +1,15 @@
-Welcome to the ong-puentes-de-saber wiki!
+# Puentes de Saber — Guía del Equipo
+
+Bienvenido al espacio de documentación interna del proyecto. Aquí encontrarás todo lo que necesitás saber para trabajar en el repositorio.
+
+## Páginas
+
+- [Flujo de trabajo Git](Flujo-de-trabajo-Git)
+- [Asignación de Issues](Asignación-de-Issues)
+- [Versionado y Releases](Versionado-y-Releases)
+
+## Recursos útiles
+
+- [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) — Convenciones de código y pull requests
+- [Issues](../issues) — Tareas del proyecto
+- [Validador W3C](https://validator.w3.org/)
