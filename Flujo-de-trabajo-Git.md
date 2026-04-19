@@ -1,5 +1,3 @@
-# Flujo de trabajo Git
-
 ## 1. Clonar el repositorio
 
 ```bash
