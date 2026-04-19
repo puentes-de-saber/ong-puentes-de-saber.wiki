@@ -11,10 +11,12 @@
 
 ## Cómo crear un release
 
+```bash
 git checkout main
 git pull origin main
 git tag -a v0.1.0 -m "Descripción del release"
 git push origin v0.1.0
+```
 
 ## Convención de versiones
 
