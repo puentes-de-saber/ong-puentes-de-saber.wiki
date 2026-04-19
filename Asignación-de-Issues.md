@@ -1,5 +1,3 @@
-# Asignación de Issues
-
 | Issue | Página | Branch | Responsable |
 |-------|--------|--------|-------------|
 | #1 | index.html | `feature/index` | Gabriel Polverini |
