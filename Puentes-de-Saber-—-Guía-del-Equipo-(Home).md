@@ -1,5 +1,3 @@
-# Puentes de Saber — Guía del Equipo
-
 Bienvenido al espacio de documentación interna del proyecto. Aquí encontrarás todo lo que necesitás saber para trabajar en el repositorio.
 
 ## Páginas
